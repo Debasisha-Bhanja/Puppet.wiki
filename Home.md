@@ -1,11 +1,17 @@
-sudo netstat -ltnp 
-sudo service apache2 stop 
-sudo puppet cert list -all 
-puppet cert sign agent1 
-puppet cert sign --all 
-https://docs.puppet.com/puppet/latest/configuration.html#dnsaltnames 
-sudo service puppet stop sudo puppet agent --server puppetmaster.localdomain --waitforcert 20 --test rm -rf /var/lib/puppet/ssl/* sudo puppet agent --test Remove all traces of the client on the server sudo puppet node clean puppetclient.localdomain puppet agent --test----for testing and generating certificates
+sudo netstat -ltnp
 
+sudo service apache2 stop 
+
+sudo puppet cert list -all 
+
+puppet cert sign agent1 
+
+puppet cert sign --all 
+
+https://docs.puppet.com/puppet/latest/configuration.html#dnsaltnames 
+
+sudo service puppet stop 
+sudo service puppet stop sudo puppet agent --server puppetmaster.localdomain --waitforcert 20 --test rm -rf /var/lib/puppet/ssl/* sudo puppet agent --test Remove all traces of the client on the server sudo puppet node clean puppetclient.localdomain puppet agent --test----for testing and generating certificates
 
 Issue: Exiting; no certificate found and waitforcert is disabled
 Solution) on master do following task.
